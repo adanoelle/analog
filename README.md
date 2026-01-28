@@ -1,7 +1,9 @@
-# analog
-
-> something that is similar or comparable to something else either in general or in
-> some specific detail
+<table width="100%">
+<tr>
+<td><h1>analog</h1></td>
+<td align="right"><sub>something that is similar or comparable to something else<br>either in general or in some specific detail</sub></td>
+</tr>
+</table>
 
 A music learning journal documenting the parallel study of guitar, algorithmic music,
 and music theory.
